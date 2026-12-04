@@ -1,5 +1,7 @@
 # Reddit Feed Digest
 
+> Part of [ViktorKav's open AI base](https://github.com/viktorkav/ia) (in Portuguese): prompts, skills and whole projects to use as a starting point.
+
 Python project that collects Reddit threads and RSS articles, ranks the most relevant items, optionally uses Gemini to generate editor picks and translated headlines, and renders a static HTML briefing.
 
 ## What is included
